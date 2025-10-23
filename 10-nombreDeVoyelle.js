@@ -9,10 +9,51 @@
   Placeholder : levée d'erreur pour indiquer que l'exercice doit être implémenté.
 */
 function nombreDeVoyelles(phrase) {
-  // Exercice non implémenté : doit compter les voyelles
-  // Placeholder neutre : retourne 0 pour indiquer non-implémentation
-  return 0;
+const voyelles = "a e i o u y";
+let compt = 0;
+
+for(let i=0; i< phrase.length; i++) {
+ if (phrase[i]=== "a") {
+  compt ++ ;
+ }
+ else if (phrase[i]=== "e"){
+  compt ++; 
+ }
+ else if (phrase[i]=== "u"){
+  compt ++; 
+ }
+ else if (phrase[i]=== "i"){
+  compt ++; 
+ }
+ else if (phrase[i]=== "o"){
+  compt ++; 
+ }
+else if (phrase[i]=== "u"){
+  compt ++; 
+ }
+ else if (phrase[i]=== "y"){
+  compt ++; 
+ }
+
 }
+
+return compt;
+}
+
+console.log(nombreDeVoyelles('bonjour le monde'))
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 // Ne pas modifier la ligne ci-dessous
 module.exports = { nombreDeVoyelles }

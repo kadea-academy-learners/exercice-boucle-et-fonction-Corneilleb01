@@ -10,10 +10,14 @@
   la fonction par son implémentation. Le placeholder lève une erreur explicite pour
   indiquer que le code n'est pas encore implémenté.
 */
-function direBonjour() {
+
   // Exercice non implémenté : l'étudiant doit afficher "Bonjour le monde".
   // Placeholder neutre : ne fait rien et retourne undefined.
-}
 
+
+  function direBonjour() {
+  console.log("Bonjour le monde");
+}
+direBonjour()
 // Ne pas modifier la ligne ci-dessous
 module.exports = { direBonjour }

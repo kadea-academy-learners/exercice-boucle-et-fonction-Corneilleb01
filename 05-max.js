@@ -10,11 +10,29 @@
 
   Placeholder : levée d'erreur pour indiquer que l'exercice doit être implémenté.
 */
-function max(a, b) {
   // Exercice non implémenté : retourner le plus grand ou un message si égaux
   // Placeholder neutre : retourne null pour indiquer non-implémentation
-  return null;
+  
+function max(a, b) {
+  // Vérifier que les deux arguments sont des nombres valides
+  if (typeof a !== "number" || typeof b !== "number") {
+    return null;
+  }
+
+  // Vérifier si les deux nombres sont égaux
+  if (a === b) {
+    return "Les deux nombres sont égaux";
+  }
+
+  // Retourner le plus grand
+  return a > b ? a : b;
 }
+
+//Exemples d'utilisation
+console.log(max(5, 10)); // 10
+console.log(max(7, 7));  // Les deux nombres sont égaux
+console.log(max(4, "abc")); // null
+
 
 // Ne pas modifier la ligne ci-dessous
 module.exports = { max }
